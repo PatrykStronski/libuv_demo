@@ -11,10 +11,8 @@ void stupid_counting(uv_idle_t *handle) {
     }
     long int i = (long int)handle->data;
 
-    printf("STarting with: %ld\n", i);
-
     i++;
-    if( i % 500 == 0 ) printf("i is %ld\n", i);
+    if( i % 1000 == 0 ) printf("i is %ld\n", i);
 
     handle->data = (void *)i;
 

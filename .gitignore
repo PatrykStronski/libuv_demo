@@ -6,4 +6,5 @@ simple/to_read/
 *.swp
 ./domain_monitor/report.csv
 ./node/input/*
+node/input
 ./domain_monitor/domain_monitor.out*

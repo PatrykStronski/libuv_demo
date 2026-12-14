@@ -38,7 +38,7 @@ function promiseReadFile(file: string): Promise<void> {
 
 async function processFiles(files: string[]): Promise<void> {
     await Promise.all(files.map(async (f) => {
-        return promiseReadFile(f)
+        return promiseReadFileExtended(f)
     }))
 }
 

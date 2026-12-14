@@ -7,6 +7,10 @@ int counter = 0; //32 bit guaranteed
 void wait_a_lil(uv_idle_t *handle) {
     counter++;
 
+    if(counter % 100000 == 0) {
+        printf("%d...\n", counter/100000);
+    }
+
     if(counter >= 10e5) {
         printf("Counter reached:%d\n", counter);
         uv_idle_stop(handle);
