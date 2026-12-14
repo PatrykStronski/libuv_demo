@@ -66,8 +66,6 @@ void on_report_file_open(uv_fs_t *req) {
 void write_to_csv(domain_record *rec) {
     WRITING_STATUS++;
     struct write_ctx *entry = prepare_entry(rec);
-
-    printf("%s\n", entry->entry);
     if(REPORT_FD < 0) { // it means file is not opened yet
         uv_fs_t *open_req = malloc(sizeof(uv_fs_t));
         open_req->data = (void*)entry;

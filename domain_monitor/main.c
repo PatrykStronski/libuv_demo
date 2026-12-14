@@ -17,6 +17,7 @@ int main() {
     uv_loop_t *loop = uv_default_loop();
 
     uv_fs_scandir(loop, req, DIR_TO_READ, 0, on_scan_domain_dir);
+    prinf("Before Running!\n");
     uv_run(loop, UV_RUN_DEFAULT);
 
     uv_fs_req_cleanup(req);
