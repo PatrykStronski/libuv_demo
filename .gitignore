@@ -1,0 +1,7 @@
+./simple/to_read/*
+./**/*.out
+./**/*.swp
+*.out
+*.swp
+./domain_monitor/report.csv
+./node/input/*
